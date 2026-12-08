@@ -39,3 +39,7 @@ python analyze_eye_margin.py "输入.csv"
 没有可用的分隔区时，程序只识别内置的眼宽、眼高和两项裕量结果，并将名称含 `>` 的列及 `Data Rate` 识别为参数。若要指定其他参数列，在命令末尾追加 `--sweep-columns "列名1" "列名2"`；这个选项不用于指定结果列。
 
 构建 Windows 目录版时，在 Windows x64 构建机上安装 Python 3.14 x64（含 Python Launcher 和 Tcl/Tk），然后在源码目录通过 PowerShell 运行 `.\build-windows.ps1`。脚本在独立虚拟环境中安装 PyInstaller，并按源码根目录的 `lpddr_eyemargin_analyze.spec` 构建；首次安装需访问软件包源。构建成功后，复制完整的 `dist/lpddr_eyemargin_analyze-v2026.11.20/` 目录，并运行其中的 `lpddr_eyemargin_analyze-v2026.11.20.exe`；不要只复制 EXE。
+
+## 许可证
+
+本项目采用 [CC BY-NC-SA 4.0（署名—非商业性使用—相同方式共享 4.0 国际）](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans) 许可证，完整条款见 [LICENSE](LICENSE)。第三方内容仍遵循其各自许可证。
